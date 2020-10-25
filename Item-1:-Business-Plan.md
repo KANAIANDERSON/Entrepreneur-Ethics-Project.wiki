@@ -1,1 +1,16 @@
-Welcome to the Entrepreneur-Ethics-Project wiki!
+
+# A. Company Name: Phoenix Tech
+
+# B. Long-Term Vision Statement - 
+
+
+## &nbsp; 1. What are the goals? 
+The goals of Phoenix Tech are to innovate and optimize the planning time and technology busy individuals use to provide fluidity to their life by connecting all of their devices to commonly used items. 
+
+## &nbsp; 2. Where did the idea come from ( a class, a job, a need)? 
+The idea stemmed the repetive nature of the monotonous tasks that the over-planners conduct to maintain efficiency in their days. This idea came from creating task lists on within a notebook & Calendar then having to copy and paste it a third time to your calendar, and finally to sync it with your tech devices. 
+
+## &nbsp; 3. What is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions? 
+The purpose & mission of the company is to reinvent the way people do mundane tasks by repurposing everyday items such as notebooks & lists to create a integrated item that automatically syncs with your other tech devices seamlessly. The values of the company is built upon the principals of not settling on traditions but, creating our own through innovation. 
+### nbsp;nbsp;nbsp; a. In what ways can we optimize & recreate the way in which people plan everyday tasks? 
+### nbsp;nbsp;nbsp; b. What everyday items can we replace that we can not only optimize but, also fully integrate with all other technology for a seamless experience?   
