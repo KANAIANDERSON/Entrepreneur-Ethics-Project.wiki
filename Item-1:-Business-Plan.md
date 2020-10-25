@@ -14,3 +14,9 @@ The idea stemmed the repetive nature of the monotonous tasks that the over-plann
 The purpose & mission of the company is to reinvent the way people do mundane tasks by repurposing everyday items such as notebooks & lists to create a integrated item that automatically syncs with your other tech devices seamlessly. The values of the company is built upon the principals of not settling on traditions but, creating our own through innovation. 
 ### &nbsp;&nbsp;&nbsp; a. In what ways can we optimize & recreate the way in which people plan everyday tasks? 
 ### &nbsp;&nbsp;&nbsp; b. What everyday items can we replace that we can not only optimize but, also fully integrate with all other technology for a seamless experience?   
+
+# C. External Opportunities that exist - People continually use notebooks for the planning of different mundane tasks & then have to transfer it over to their calendars then finally transitioning it over their phones & multiple calendars. We would be creating a product that ends it at step 1 with the entry to the notebook auto syncing to your Phoenix Calendar & integrating with your phone & calendars seamlessly 
+
+# D. Teams - 
+## &nbsp; a. The management team is composed of our CEO: Kanai Anderson, his strengths resign in his visionary mindset as well as his marketing prowess. 
+[*Picture of Kanai*]
