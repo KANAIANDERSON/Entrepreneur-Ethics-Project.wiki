@@ -19,4 +19,4 @@ The purpose & mission of the company is to reinvent the way people do mundane ta
 
 # D. Teams - 
 ## &nbsp; a. The management team is composed of our CEO: Kanai Anderson, his strengths resign in his visionary mindset as well as his marketing prowess. 
-[*Picture of Kanai*]
+
