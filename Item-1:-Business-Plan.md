@@ -24,3 +24,5 @@ The purpose & mission of the company is to reinvent the way people do mundane ta
 
 The case study that I have chosen is Asana. In this case study through the optimization they allowed the LVMH company, Givenchy, to speed up their various processes in which they work with other departments. Previously it took a lot of time when they were working together on different projects or product releases which prevented them from working cohesively. This was mostly due in part to each department using different programs and integrations  (Article)  https://asana.com/case-study/lvmh-givenchy-fragrance
 
+## * 
+
