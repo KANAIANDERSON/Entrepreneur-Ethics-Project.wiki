@@ -24,6 +24,25 @@ The purpose & mission of the company is to reinvent the way people do mundane ta
 
 The case study that I have chosen is Asana. In this case study through the optimization they allowed the LVMH company, Givenchy, to speed up their various processes in which they work with other departments. Previously it took a lot of time when they were working together on different projects or product releases which prevented them from working cohesively. This was mostly due in part to each department using different programs and integrations. What this showed us was how to properly make sure that are software is integrated as well as making it seamless for usage for collaborator efforts. (Article)  https://asana.com/case-study/lvmh-givenchy-fragrance
 
-## *OKRS - 5 years
+## OKR - 5 years
 
-### Objectives - Sell 200 Units 
+### Objectives - Double Revenue from previous year 
+#### Key Results - 400 Sales 
+
+## OKR - 4 Years 
+
+### Objectives - Sell first 200 Units of Product 
+#### Key Results - Facebook Marketing Campaign and 2000 visitors to website 
+
+## OKR - 1-3 Years
+
+### Objectives - Product ready for release 
+#### Key Results - Testing Phase 
+#### Key Results - OS has been created 
+#### Key Results - Product manufactured 
+
+## What Separates us: 
+
+* We are a company creation technology like no other company in the market; a notebook and productivity products that all sync together seamlessly as you write into them. 
+
+# Slogan:  Innovation from the ashes of tradition.
