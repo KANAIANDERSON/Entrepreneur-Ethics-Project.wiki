@@ -26,3 +26,4 @@ The case study that I have chosen is Asana. In this case study through the optim
 
 ## *OKRS - 5 years
 
+### Objectives - Sell 200 Units 
